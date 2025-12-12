@@ -59,4 +59,3 @@ Kateryna Tsyhanenko
 * `REACT_APP_WEATHER_API_KEY`: Your API key for OpenWeatherMap (https://openweathermap.org/api). 
 * Required to fetch weather data.
 
-> Note: Do not commit your `.env` file to version control. Add `.env` to `.gitignore`.
