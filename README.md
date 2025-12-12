@@ -1,46 +1,62 @@
-# Getting Started with Create React App
+# Weather Dashboard Project
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Idea
 
-## Available Scripts
+The Weather Dashboard is a simple single-page application (SPA) built with React and TypeScript. 
+Users can enter a city name to fetch and display current weather information, including temperature, humidity,
+and weather description. The project demonstrates React components, hooks, state management, 
+API fetching, and testing with Jest and React Testing Library.
 
-In the project directory, you can run:
+## 👥 Team
+Kateryna Tsyhanenko
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## ⚙️ Build and Run Instructions
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### Prerequisites
 
-### `npm test`
+* Node.js >= 18.x
+* npm >= 9.x
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Steps
 
-### `npm run build`
+1. Clone the repository:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+   git clone <repository-url>
+   cd weather_dashboard_project
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+2. Install dependencies:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+   npm install
 
-### `npm run eject`
+3. Create `.env` file in the project root with the following environment variable:
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+   ```env
+   REACT_APP_WEATHER_API_KEY=your_openweathermap_api_key
+   ```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+4. Run the development server:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+   npm start
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+   Open [http://localhost:3000] to view it in the browser.
 
-## Learn More
+5. Run tests:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+   ```
+   npm test
+   ```
+   Press `a` to run all tests in interactive mode.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+6. Build for production:
+
+   ```
+   npm run build
+   ```
+
+## Environment Variables
+
+* `REACT_APP_WEATHER_API_KEY`: Your API key for OpenWeatherMap (https://openweathermap.org/api). 
+* Required to fetch weather data.
+
+> Note: Do not commit your `.env` file to version control. Add `.env` to `.gitignore`.
